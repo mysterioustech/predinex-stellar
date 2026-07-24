@@ -2,6 +2,8 @@ import os
 import re
 import glob
 
+import utils.transport
+import utils.session
 TEST_FILES_DIR = "contracts/predinex/src/"
 
 def main():
